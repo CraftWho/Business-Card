@@ -1,0 +1,45 @@
+body {
+    margin: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.avatar {
+    width: 150px;
+    animation: slideLeft 2s infinite
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #000000;
+    color: #fcf300;
+    border-bottom: 6px solid #FFE66D;
+    border-right: 6px solid #FFE66D;
+    border-radius: 6px;
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 5);
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: scale(1.1);
+    background: red;
+}
+
+.border-blue {
+    border: 1px dotted blue;
+}
+
+@keyframes slideLeft {
+    From {
+        transform: translateX(200px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(-164px);
+        opacity: 1;
+    }
+}
